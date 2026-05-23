@@ -14,6 +14,7 @@ Responsive Netflix homepage clone built using HTML and CSS.
 - CSS
 
 ## Live Demo
+https://anweshpawar.github.io/ultraflix-responsive-clone/
 
 ## Author
 Anwesh Pawar
