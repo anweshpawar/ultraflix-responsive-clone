@@ -1,0 +1,36 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="screen" x1="0" y1="0" x2="72" y2="72">
+<stop offset="0%" stop-color="#FF3B5C"/>
+<stop offset="100%" stop-color="#8B1EFF"/>
+</linearGradient>
+
+<radialGradient id="glow" cx="50%" cy="50%" r="60%">
+<stop offset="0%" stop-color="#FFB3F5"/>
+<stop offset="100%" stop-color="#D500F9"/>
+</radialGradient>
+</defs>
+
+<!-- TV stand -->
+<rect x="26" y="58" width="20" height="4" rx="2" fill="#B100FF"/>
+
+<!-- TV leg -->
+<path d="M33 54L30 58H42L39 54Z" fill="#D000FF"/>
+
+<!-- TV body -->
+<rect x="16" y="18" width="40" height="30"
+rx="4"
+fill="url(#screen)"/>
+
+<!-- Screen -->
+<rect x="20" y="22" width="32" height="22"
+rx="2"
+fill="url(#glow)"/>
+
+<!-- Reflection -->
+<path d="M22 24L48 24L30 42Z"
+fill="white"
+opacity="0.12"/>
+
+</svg>

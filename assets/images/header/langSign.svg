@@ -1,0 +1,26 @@
+<svg width="16" height="16" viewBox="0 0 16 16"
+xmlns="http://www.w3.org/2000/svg">
+
+<!-- Left character -->
+<text x="2" y="11"
+font-size="9"
+font-family="Arial"
+font-weight="bold"
+fill="white">
+A
+</text>
+
+<!-- Right character -->
+<text x="9" y="13"
+font-size="7"
+font-family="Arial"
+font-weight="bold"
+fill="white">
+文
+</text>
+
+<!-- Small star/translation mark -->
+<path d="M7.5 3L8.2 5H10L8.5 6.2L9.2 8L7.5 7L5.8 8L6.5 6.2L5 5H6.8L7.5 3Z"
+fill="white"/>
+
+</svg>

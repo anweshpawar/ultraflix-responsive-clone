@@ -1,0 +1,51 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="scopeBody" x1="20" y1="20" x2="60" y2="60">
+<stop offset="0%" stop-color="#FF3A54"/>
+<stop offset="100%" stop-color="#FF0055"/>
+</linearGradient>
+
+<linearGradient id="scopeStand" x1="0" y1="0" x2="72" y2="72">
+<stop offset="0%" stop-color="#FF4BD8"/>
+<stop offset="100%" stop-color="#8A2BE2"/>
+</linearGradient>
+</defs>
+
+<!-- Telescope body -->
+<g transform="rotate(-35 40 36)">
+<rect x="25" y="28" width="30" height="16" rx="8"
+fill="url(#scopeBody)"/>
+
+<!-- Telescope lens -->
+<circle cx="54" cy="36" r="10"
+fill="#FFB3D9"/>
+
+<circle cx="54" cy="36" r="7"
+fill="#D92FFF"/>
+
+<!-- Back tube -->
+<rect x="16" y="31" width="12" height="10" rx="5"
+fill="#B700FF"/>
+</g>
+
+<!-- Joint -->
+<circle cx="34" cy="42" r="6"
+fill="#FF0080"/>
+
+<!-- Stand -->
+<path d="M34 47L26 62H42L34 47Z"
+fill="url(#scopeStand)"/>
+
+<!-- Base -->
+<rect x="22" y="60" width="24" height="6" rx="3"
+fill="#C100FF"/>
+
+<!-- Stars -->
+<path d="M10 18L12 22L16 24L12 26L10 30L8 26L4 24L8 22L10 18Z"
+fill="#FF2B5C"/>
+
+<path d="M58 54L60 58L64 60L60 62L58 66L56 62L52 60L56 58L58 54Z"
+fill="#FF2B5C"/>
+
+</svg>
